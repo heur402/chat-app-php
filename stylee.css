@@ -1,0 +1,774 @@
+/* Reset & Base Styles */
+* {
+    box-sizing: border-box;
+}
+/* Tailwind: box-border class (or use Tailwind's preflight/base reset which includes this) */
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    /* Tailwind: font-sans (with custom config) or font-['Segoe_UI'] */
+    margin: 0;
+    /* Tailwind: m-0 */
+    padding: 0;
+    /* Tailwind: p-0 */
+    background-image: url('assets/bgImage.svg');
+    /* Tailwind: bg-[url('assets/bgImage.svg')] */
+    background-size: cover;
+    /* Tailwind: bg-cover */
+    color: #1e2a3a;
+    /* Tailwind: text-[#1e2a3a] */
+    line-height: 1.5;
+    /* Tailwind: leading-normal or leading-[1.5] */
+}
+
+/* griding container */
+.griding-container {
+    display: flex;
+    /* Tailwind: flex */
+    align-items: center;
+    /* Tailwind: items-center */
+    justify-content: center;
+    /* Tailwind: justify-center */
+    gap: 50px;
+    /* Tailwind: gap-[50px] or gap-12 (48px) */
+    margin: 8% 0;
+    /* Tailwind: my-[8%] */
+}
+
+.griding-register {
+    margin: 6% 0;
+    /* Tailwind: my-[6%] */
+}
+
+/* griding */
+.griding img {
+  margin: 0;
+  /* Tailwind: m-0 */
+  padding: 0;
+  /* Tailwind: p-0 */
+  width: 25vw;
+  /* Tailwind: w-[25vw] */
+}
+
+/* Container */
+.container {
+  width: 420px;
+  /* Tailwind: w-[420px] */
+  border-width: 2px;
+  /* Tailwind: border-2 */
+  border-style: solid;
+  /* Tailwind: border-solid (default) */
+  border-color: #6b7280;
+  /* Tailwind: border-gray-500 */
+  background-color: rgba(255, 255, 255, 0.08);
+  /* Tailwind: bg-white/[0.08] or bg-white/5 */
+  color: #ffffff;
+  /* Tailwind: text-white */
+  padding: 1.5rem;
+  /* Tailwind: p-6 */
+  display: flex;
+  /* Tailwind: flex */
+  flex-direction: column;
+  /* Tailwind: flex-col */
+  gap: 1.5rem;
+  /* Tailwind: gap-6 */
+  border-radius: 0.5rem;
+  /* Tailwind: rounded-lg */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+              0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  /* Tailwind: shadow-lg */
+}
+
+
+.login-page .background-layer {
+    position: absolute;
+    /* Tailwind: absolute */
+    inset: 0;
+    /* Tailwind: inset-0 */
+    background-size: cover;
+    /* Tailwind: bg-cover */
+    background-position: center;
+    /* Tailwind: bg-center */
+    opacity: 0.18;
+    /* Tailwind: opacity-[0.18] or opacity-20 */
+    pointer-events: none;
+    /* Tailwind: pointer-events-none */
+}
+
+.login-page .container {
+    position: relative;
+    /* Tailwind: relative */
+    max-width: 480px;
+    /* Tailwind: max-w-[480px] */
+    margin: 70px auto;
+    /* Tailwind: my-[70px] mx-auto */
+    padding: 36px 32px;
+    /* Tailwind: px-8 py-9 or p-[36px_32px] */
+    background: rgba(255, 255, 255, 0.94);
+    /* Tailwind: bg-white/[0.94] */
+    border: 1px solid rgba(255, 255, 255, 0.76);
+    /* Tailwind: border border-white/[0.76] */
+    backdrop-filter: blur(18px);
+    /* Tailwind: backdrop-blur-[18px] or backdrop-blur-lg */
+}
+
+.auth-card {
+    display: grid;
+    /* Tailwind: grid */
+    gap: 24px;
+    /* Tailwind: gap-6 */
+}
+
+.brand {
+    display: grid;
+    /* Tailwind: grid */
+    gap: 18px;
+    /* Tailwind: gap-[18px] */
+    text-align: center;
+    /* Tailwind: text-center */
+}
+
+.brand img {
+    width: 70px;
+    /* Tailwind: w-[70px] */
+    margin: 0 auto;
+    /* Tailwind: mx-auto */
+}
+
+.brand-copy .eyebrow {
+    display: inline-block;
+    /* Tailwind: inline-block */
+    color: #2563eb;
+    /* Tailwind: text-blue-600 */
+    font-size: 0.86rem;
+    /* Tailwind: text-sm */
+    font-weight: 700;
+    /* Tailwind: font-bold */
+    letter-spacing: 0.08em;
+    /* Tailwind: tracking-[0.08em] or tracking-wide */
+    text-transform: uppercase;
+    /* Tailwind: uppercase */
+}
+
+.brand-copy h1 {
+    margin: 8px 0 4px;
+    /* Tailwind: my-2 */
+    font-size: 2rem;
+    /* Tailwind: text-4xl */
+    line-height: 1.1;
+    /* Tailwind: leading-[1.1] */
+}
+
+.brand-copy p {
+    margin: 0;
+    /* Tailwind: m-0 */
+    color: #475569;
+    /* Tailwind: text-slate-600 */
+    font-size: 0.98rem;
+    /* Tailwind: text-base */
+}
+
+.form-field {
+    display: grid;
+    /* Tailwind: grid */
+    gap: 10px;
+    /* Tailwind: gap-2.5 */
+}
+
+.c{
+    color: #344054;
+    /* Tailwind: text-[#344054] */
+    font-size: 0.95rem;
+    /* Tailwind: text-base */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+}
+
+.field-input {
+    position: relative;
+    /* Tailwind: relative */
+}
+
+.field-input input {
+    width: 100%;
+    /* Tailwind: w-full */
+    padding: 14px 50px 14px 46px;
+    /* Tailwind: py-[14px] pr-[50px] pl-[46px] */
+    border: 1px solid #d2d8e2;
+    /* Tailwind: border border-[#d2d8e2] */
+    border-radius: 12px;
+    /* Tailwind: rounded-xl */
+    background: #f8fafc;
+    /* Tailwind: bg-slate-50 */
+}
+
+.field-input input:focus {
+    outline: none;
+    /* Tailwind: outline-none */
+    border-color: #3b82f6;
+    /* Tailwind: focus:border-blue-500 */
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+    /* Tailwind: focus:ring-4 focus:ring-blue-500/10 */
+    background: #ffffff;
+    /* Tailwind: focus:bg-white */
+}
+
+.field-icon {
+    position: absolute;
+    /* Tailwind: absolute */
+    top: 50%;
+    /* Tailwind: top-1/2 */
+    left: 14px;
+    /* Tailwind: left-[14px] */
+    width: 20px;
+    /* Tailwind: w-5 */
+    height: 20px;
+    /* Tailwind: h-5 */
+    transform: translateY(-50%);
+    /* Tailwind: -translate-y-1/2 */
+    opacity: 0.75;
+    /* Tailwind: opacity-75 */
+    background-size: contain;
+    /* Tailwind: bg-contain */
+    background-repeat: no-repeat;
+    /* Tailwind: bg-no-repeat */
+}
+
+.email-icon {
+    background-image: url('assets/logo_icon.svg');
+    /* Tailwind: bg-[url('assets/logo_icon.svg')] */
+}
+
+.password-icon {
+    background-image: url('assets/logo_icon.svg');
+    /* Tailwind: bg-[url('assets/logo_icon.svg')] */
+}
+
+.password-toggle {
+    position: absolute;
+    /* Tailwind: absolute */
+    top: 50%;
+    /* Tailwind: top-1/2 */
+    right: 14px;
+    /* Tailwind: right-[14px] */
+    transform: translateY(-50%);
+    /* Tailwind: -translate-y-1/2 */
+    background: transparent;
+    /* Tailwind: bg-transparent */
+    border: none;
+    /* Tailwind: border-none */
+    color: #4361ee;
+    /* Tailwind: text-[#4361ee] */
+    font-weight: 700;
+    /* Tailwind: font-bold */
+    cursor: pointer;
+    /* Tailwind: cursor-pointer */
+    padding: 0 8px;
+    /* Tailwind: px-2 */
+}
+
+.form-row {
+    display: flex;
+    /* Tailwind: flex */
+    justify-content: space-between;
+    /* Tailwind: justify-between */
+    align-items: center;
+    /* Tailwind: items-center */
+    gap: 12px;
+    /* Tailwind: gap-3 */
+    flex-wrap: wrap;
+    /* Tailwind: flex-wrap */
+}
+
+.remember {
+    display: inline-flex;
+    /* Tailwind: inline-flex */
+    align-items: center;
+    /* Tailwind: items-center */
+    gap: 10px;
+    /* Tailwind: gap-2.5 */
+    color: #334155;
+    /* Tailwind: text-slate-700 */
+    font-size: 0.94rem;
+    /* Tailwind: text-base */
+}
+
+.remember input {
+    width: 16px;
+    /* Tailwind: w-4 */
+    height: 16px;
+    /* Tailwind: h-4 */
+}
+
+.forgot-link {
+    color: #2563eb;
+    /* Tailwind: text-blue-600 */
+    font-size: 0.94rem;
+    /* Tailwind: text-base */
+    text-decoration: none;
+    /* Tailwind: no-underline */
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+    /* Tailwind: hover:underline */
+}
+
+#login-button {
+    margin-top: 8px;
+    /* Tailwind: mt-2 */
+    padding: 14px;
+    /* Tailwind: p-[14px] or p-3.5 */
+    border-radius: 14px;
+    /* Tailwind: rounded-2xl */
+    font-size: 1rem;
+    /* Tailwind: text-base */
+    text-transform: uppercase;
+    /* Tailwind: uppercase */
+    letter-spacing: 0.02em;
+    /* Tailwind: tracking-[0.02em] */
+}
+
+#login-button:disabled {
+    opacity: 0.6;
+    /* Tailwind: disabled:opacity-60 */
+    cursor: not-allowed;
+    /* Tailwind: disabled:cursor-not-allowed */
+}
+
+.divider {
+    display: flex;
+    /* Tailwind: flex */
+    align-items: center;
+    /* Tailwind: items-center */
+    text-align: center;
+    /* Tailwind: text-center */
+    gap: 12px;
+    /* Tailwind: gap-3 */
+    color: #667085;
+    /* Tailwind: text-gray-500 */
+    font-size: 0.9rem;
+    /* Tailwind: text-sm */
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    /* Tailwind: (use before: and after: pseudo-elements) */
+    flex: 1;
+    /* Tailwind: before:flex-1 after:flex-1 */
+    height: 1px;
+    /* Tailwind: before:h-px after:h-px */
+    background: #e2e8f0;
+    /* Tailwind: before:bg-slate-200 after:bg-slate-200 */
+}
+
+.social-group {
+    display: grid;
+    /* Tailwind: grid */
+    gap: 12px;
+    /* Tailwind: gap-3 */
+}
+
+.social-btn {
+    width: 100%;
+    /* Tailwind: w-full */
+    padding: 13px 16px;
+    /* Tailwind: px-4 py-[13px] */
+    border: 1px solid #cbd5e1;
+    /* Tailwind: border border-slate-300 */
+    border-radius: 14px;
+    /* Tailwind: rounded-2xl */
+    background: white;
+    /* Tailwind: bg-white */
+    color: #0f172a;
+    /* Tailwind: text-slate-900 */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+    cursor: pointer;
+    /* Tailwind: cursor-pointer */
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    /* Tailwind: transition-all duration-[180ms] ease */
+}
+
+.social-btn:hover {
+    transform: translateY(-1px);
+    /* Tailwind: hover:-translate-y-px */
+    border-color: #94a3b8;
+    /* Tailwind: hover:border-slate-400 */
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    /* Tailwind: hover:shadow-lg */
+}
+
+.social-btn.google {
+    color: #111827;
+    /* Tailwind: text-gray-900 */
+}
+
+.social-btn.github {
+    color: #111827;
+    /* Tailwind: text-gray-900 */
+}
+
+.register-copy {
+    margin: 0;
+    /* Tailwind: m-0 */
+    color: #64748b;
+    /* Tailwind: text-slate-500 */
+    font-size: 0.95rem;
+    /* Tailwind: text-base */
+    text-align: center;
+    /* Tailwind: text-center */
+}
+
+.register-copy a {
+    color: #2563eb;
+    /* Tailwind: text-blue-600 */
+    text-decoration: none;
+    /* Tailwind: no-underline */
+}
+
+.register-copy a:hover {
+    text-decoration: underline;
+    /* Tailwind: hover:underline */
+}
+
+/* Form Elements */
+input, button {
+    display: block;
+    /* Tailwind: block */
+    width: 100%;
+    /* Tailwind: w-full */
+    margin: 12px 0;
+    /* Tailwind: my-3 */
+    padding: 12px 14px;
+    /* Tailwind: px-[14px] py-3 */
+    font-size: 0.95rem;
+    /* Tailwind: text-base */
+    font-family: inherit;
+    /* Tailwind: font-inherit */
+    border: 1px solid #ccd7e4;
+    /* Tailwind: border border-[#ccd7e4] */
+    border-radius: 8px;
+    /* Tailwind: rounded-lg */
+    transition: all 0.2s ease;
+    /* Tailwind: transition-all duration-200 ease */
+}
+
+input:focus {
+    outline: none;
+    /* Tailwind: focus:outline-none */
+    border-color: #2c7be5;
+    /* Tailwind: focus:border-[#2c7be5] */
+    box-shadow: 0 0 0 3px rgba(44, 123, 229, 0.1);
+    /* Tailwind: focus:ring-3 focus:ring-[#2c7be5]/10 */
+}
+
+button {
+    background-color: #2c7be5;
+    /* Tailwind: bg-[#2c7be5] */
+    color: white;
+    /* Tailwind: text-white */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+    border: none;
+    /* Tailwind: border-none */
+    cursor: pointer;
+    /* Tailwind: cursor-pointer */
+    transition: background-color 0.2s ease, transform 0.05s ease;
+    /* Tailwind: transition-all duration-200 */
+}
+
+button:hover {
+    background-color: #1a68d1;
+    /* Tailwind: hover:bg-[#1a68d1] */
+}
+
+button:active {
+    transform: scale(0.98);
+    /* Tailwind: active:scale-98 */
+}
+
+/* Error Message */
+.error {
+    color: #e53e3e;
+    /* Tailwind: text-red-600 */
+    font-size: 0.85rem;
+    /* Tailwind: text-sm */
+    margin-top: -6px;
+    /* Tailwind: -mt-1.5 */
+    margin-bottom: 12px;
+    /* Tailwind: mb-3 */
+}
+
+/* App Layout */
+.app {
+    display: flex;
+    /* Tailwind: flex */
+    height: 100vh;
+    /* Tailwind: h-screen */
+    overflow: hidden;
+    /* Tailwind: overflow-hidden */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 320px;
+    /* Tailwind: w-80 */
+    background: #1f2d3d00;
+    /* Tailwind: bg-[#1f2d3d]/0 or bg-transparent */
+    color: #f0f4f8;
+    /* Tailwind: text-[#f0f4f8] */
+    padding: 24px 20px;
+    /* Tailwind: px-5 py-6 */
+    display: flex;
+    /* Tailwind: flex */
+    flex-direction: column;
+    /* Tailwind: flex-col */
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.04);
+    /* Tailwind: shadow-[2px_0_12px_rgba(0,0,0,0.04)] */
+}
+
+.user-info {
+    border-bottom: 1px solid #334252;
+    /* Tailwind: border-b border-[#334252] */
+    padding-bottom: 16px;
+    /* Tailwind: pb-4 */
+    margin-bottom: 20px;
+    /* Tailwind: mb-5 */
+    color: #ffffff;
+    /* Tailwind: text-white */
+}
+
+.user-info h3 {
+    margin: 0 0 6px 0;
+    /* Tailwind: mb-1.5 */
+    font-size: 1.1rem;
+    /* Tailwind: text-lg */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+    
+}
+
+.user-info p {
+    margin: 0;
+    /* Tailwind: m-0 */
+    font-size: 0.85rem;
+    /* Tailwind: text-sm */
+    opacity: 0.8;
+    /* Tailwind: opacity-80 */
+}
+
+.users-list {
+    overflow-y: auto;
+    /* Tailwind: overflow-y-auto */
+    flex: 1;
+    /* Tailwind: flex-1 */
+}
+
+.user-item {
+    padding: 12px 14px;
+    /* Tailwind: px-[14px] py-3 */
+    cursor: pointer;
+    /* Tailwind: cursor-pointer */
+    border-radius: 8px;
+    /* Tailwind: rounded-lg */
+    margin-bottom: 4px;
+    /* Tailwind: mb-1 */
+    transition: background-color 0.2s ease;
+    /* Tailwind: transition-colors duration-200 */
+    font-weight: 500;
+    /* Tailwind: font-medium */
+}
+
+.user-item:hover {
+    background-color: #2d3e50;
+    /* Tailwind: hover:bg-[#2d3e50] */
+}
+
+.user-item.active {
+    background-color: #2c7be5;
+    /* Tailwind: bg-[#2c7be5] */
+    color: white;
+    /* Tailwind: text-white */
+}
+
+/* Chat Container */
+.chat-container {
+    flex: 1;
+    /* Tailwind: flex-1 */
+    display: flex;
+    /* Tailwind: flex */
+    flex-direction: column;
+    /* Tailwind: flex-col */
+    background-color: #f8fafc00;
+    /* Tailwind: bg-[#f8fafc]/0 */
+}
+
+.chat-header {
+    background: #ffffff00;
+    /* Tailwind: bg-transparent */
+    padding: 15px 28px;
+    /* Tailwind: px-7 py-[15px] */
+    border-bottom: 1px solid #e2e8f067;
+    /* Tailwind: border-b border-slate-200/40 */
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+    /* Tailwind: shadow-sm */
+    color: #ffffff;
+    /* Tailwind: text-white */
+}
+
+.chat-header h2 {
+    margin: 0;
+    /* Tailwind: m-0 */
+    font-size: 1.25rem;
+    /* Tailwind: text-xl */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+    color: #0f172a;
+    /* Tailwind: text-slate-900 */
+}
+
+.chat-header p {
+    margin: 6px 0 0;
+    /* Tailwind: mt-1.5 */
+    font-size: 0.85rem;
+    /* Tailwind: text-sm */
+    color: #5b6e8c;
+    /* Tailwind: text-[#5b6e8c] */
+}
+
+/* Chat Messages */
+.chat-messages {
+    flex: 1;
+    /* Tailwind: flex-1 */
+    padding: 24px 28px;
+    /* Tailwind: px-7 py-6 */
+    overflow-y: auto;
+    /* Tailwind: overflow-y-auto */
+    display: flex;
+    /* Tailwind: flex */
+    flex-direction: column;
+    /* Tailwind: flex-col */
+    gap: 12px;
+    /* Tailwind: gap-3 */
+    background: #f8fafc00;
+    /* Tailwind: bg-transparent */
+}
+
+.message {
+    max-width: 70%;
+    /* Tailwind: max-w-[70%] */
+    padding: 12px 16px;
+    /* Tailwind: px-4 py-3 */
+    border-radius: 18px;
+    /* Tailwind: rounded-[18px] */
+    line-height: 1.4;
+    /* Tailwind: leading-[1.4] */
+    font-size: 0.9rem;
+    /* Tailwind: text-sm */
+    word-wrap: break-word;
+    /* Tailwind: break-words */
+}
+
+.sent {
+    background-color: #2c7be5;
+    /* Tailwind: bg-[#2c7be5] */
+    color: white;
+    /* Tailwind: text-white */
+    align-self: flex-end;
+    /* Tailwind: self-end */
+    border-bottom-right-radius: 6px;
+    /* Tailwind: rounded-br-md */
+}
+
+.received {
+    background-color: #ffffff00;
+    /* Tailwind: bg-transparent */
+    border: 1px solid #e2e8f0;
+    /* Tailwind: border border-slate-200 */
+    color: #ffffff;
+    /* Tailwind: text-white */
+    align-self: flex-start;
+    /* Tailwind: self-start */
+    border-bottom-left-radius: 6px;
+    /* Tailwind: rounded-bl-md */
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.02);
+    /* Tailwind: shadow-sm */
+}
+
+/* Chat Input Area */
+.chat-input {
+    display: flex;
+    /* Tailwind: flex */
+    padding: 18px 24px;
+    /* Tailwind: px-6 py-[18px] */
+    background: #ffffff00;
+    /* Tailwind: bg-transparent */
+    border-top: 1px solid #e2e8f028;
+    /* Tailwind: border-t border-slate-200/10 */
+    gap: 12px;
+    /* Tailwind: gap-3 */
+}
+
+#message-input {
+    flex: 1;
+    /* Tailwind: flex-1 */
+    margin: 0;
+    /* Tailwind: m-0 */
+    border-radius: 40px;
+    /* Tailwind: rounded-full */
+    padding: 12px 18px;
+    /* Tailwind: px-[18px] py-3 */
+    background-color: #f1f5f900;
+    /* Tailwind: bg-transparent */
+    border: 1px solid #e2e8f03a;
+    /* Tailwind: border border-slate-200/25 */
+}
+
+#message-input:focus {
+    background-color: #ffffff09;
+    /* Tailwind: focus:bg-white/5 */
+    color: white;
+    /* Tailwind: focus:text-white */
+}
+
+.chat-input button {
+    width: auto;
+    /* Tailwind: w-auto */
+    margin: 0;
+    /* Tailwind: m-0 */
+    padding: 0 24px;
+    /* Tailwind: px-6 */
+    border-radius: 40px;
+    /* Tailwind: rounded-full */
+    background-color: #2c7be5;
+    /* Tailwind: bg-[#2c7be5] */
+    font-weight: 600;
+    /* Tailwind: font-semibold */
+}
+
+/* Scrollbar Styling (optional, for better polish) */
+::-webkit-scrollbar {
+    width: 6px;
+    /* Tailwind: [&::-webkit-scrollbar]:w-1.5 (using arbitrary variant) */
+}
+
+::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    /* Tailwind: [&::-webkit-scrollbar-track]:bg-slate-200 */
+    border-radius: 4px;
+    /* Tailwind: [&::-webkit-scrollbar-track]:rounded */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    /* Tailwind: [&::-webkit-scrollbar-thumb]:bg-slate-400 */
+    border-radius: 4px;
+    /* Tailwind: [&::-webkit-scrollbar-thumb]:rounded */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5b6e8c;
+    /* Tailwind: [&::-webkit-scrollbar-thumb]:hover:bg-[#5b6e8c] */
+}
